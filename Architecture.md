@@ -58,6 +58,8 @@ Type annotations drive both pipelines simultaneously. `Annotated[str, Argument(h
 | `ToolContext` | `tooli/command.py` | Dataclass carrying global flag values |
 | `ExecutionContext` | `tooli/detect.py` | Frozen dataclass with caller detection results |
 | `CallerCategory` | `tooli/detect.py` | Enum: human, ai_agent, ci_cd, container, unknown_automation |
+| `TooliResult` | `tooli/python_api.py` | Frozen generic dataclass for Python API call/stream results |
+| `TooliError` | `tooli/python_api.py` | Frozen dataclass for structured error results in Python API |
 
 ## Output Flow
 

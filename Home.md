@@ -19,7 +19,7 @@ Write one function, get a CLI, an MCP tool, and a self-documenting schema.
 
 ## Project Status
 
-**Current version: 4.1.0** — Caller-Aware Agent Runtime
+**Current version: 5.0.0** — The Universal Agent Tool Interface
 
 | Phase | Description | Status |
 |-------|-------------|--------|
@@ -28,6 +28,7 @@ Write one function, get a CLI, an MCP tool, and a self-documenting schema.
 | Phase 3 | Advanced Features | Complete |
 | v4.0 | Agent Skill Platform | Complete |
 | v4.1 | Caller-Aware Agent Runtime | Complete |
+| v5.0 | Universal Agent Tool Interface | Complete |
 
 See the [Roadmap](Roadmap) for detailed progress.
 

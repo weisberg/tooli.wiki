@@ -4,6 +4,20 @@ Tooli development is organized into **parallel work streams** so multiple develo
 
 See [PLAN.md](https://github.com/weisberg/tooli/blob/main/PLAN.md) for full issue details.
 
+## v5.0: Universal Agent Tool Interface (Complete)
+
+The v5.0 release adds a Python API, capabilities, handoffs, and multi-framework integration:
+- `app.call()`, `app.acall()` for typed in-process invocation returning `TooliResult`
+- `app.stream()`, `app.astream()` for iterating list results item by item
+- `capabilities=[...]` for granular permission declarations with STRICT mode enforcement
+- `handoffs=[...]` and `delegation_hint` for multi-agent workflow orchestration
+- Error `field` mapping linking errors to specific input parameters
+- `output_schema` in envelope meta for detailed response format
+- AGENTS.md generator for GitHub Copilot / OpenAI Codex compatibility
+- 4 agent SDK integration examples (Claude, OpenAI, LangChain, Google ADK)
+- All 18 example apps updated with v5 metadata
+- 529+ tests total
+
 ## v4.1: Caller-Aware Agent Runtime (Complete)
 
 The v4.1 release adds the `TOOLI_CALLER` convention and caller detection module:
