@@ -4,6 +4,20 @@ Tooli development is organized into **parallel work streams** so multiple develo
 
 See [PLAN.md](https://github.com/weisberg/tooli/blob/main/PLAN.md) for full issue details.
 
+## v4.1: Caller-Aware Agent Runtime (Complete)
+
+The v4.1 release adds the `TOOLI_CALLER` convention and caller detection module:
+- 5-category heuristic detection (human, AI agent, CI/CD, container, unknown automation)
+- `TOOLI_CALLER` environment variable convention for explicit agent identification
+- `detect-context` builtin command on every Tooli app
+- Caller metadata in envelope, telemetry, and invocation recordings
+- Adaptive confirmation and help formatting for agents
+- 100 new tests (359 total)
+
+## v4.0: Agent Skill Platform (Complete)
+
+Task-oriented SKILL.md, `--agent-bootstrap`, `PipeContract`, composition inference, `tooli init`, metadata coverage, Claude Code integration. 73 new tests.
+
 ## Completed (27 issues closed)
 
 All of Phase 1 and significant portions of Phase 2 and Phase 3 are implemented:

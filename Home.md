@@ -19,11 +19,15 @@ Write one function, get a CLI, an MCP tool, and a self-documenting schema.
 
 ## Project Status
 
+**Current version: 4.1.0** — Caller-Aware Agent Runtime
+
 | Phase | Description | Status |
 |-------|-------------|--------|
-| Phase 1 | Core Foundation (MVP) | In Progress |
-| Phase 2 | Agent Differentiation | Planned |
-| Phase 3 | Advanced Features | Planned |
+| Phase 1 | Core Foundation (MVP) | Complete |
+| Phase 2 | Agent Differentiation | Complete |
+| Phase 3 | Advanced Features | Complete |
+| v4.0 | Agent Skill Platform | Complete |
+| v4.1 | Caller-Aware Agent Runtime | Complete |
 
 See the [Roadmap](Roadmap) for detailed progress.
 

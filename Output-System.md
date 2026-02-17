@@ -26,9 +26,12 @@ All JSON/JSONL output is wrapped in a standard envelope:
   "result": { "files": ["a.txt", "b.txt"], "count": 2 },
   "meta": {
     "tool": "file-tools.find-files",
-    "version": "1.0.0",
+    "version": "4.1.0",
     "duration_ms": 42,
-    "warnings": []
+    "warnings": [],
+    "caller_id": "claude-code",
+    "caller_version": "1.5.3",
+    "session_id": "sess-abc123"
   }
 }
 ```
@@ -88,11 +91,16 @@ For commands returning lists, JSONL emits one envelope per item:
 | `--response-format` | | `concise` (default) or `detailed` |
 | `--no-color` | | Disable Rich markup (also respects `NO_COLOR` env var) |
 
+## Caller-Aware Output (v4.1)
+
+When `TOOLI_CALLER` is set in the environment, the envelope `meta` section includes `caller_id`, `caller_version`, and `session_id` fields. This enables correlation across multiple CLI calls within an agent session. See the [Agent Integration Guide](https://github.com/weisberg/tooli/blob/main/docs/AGENT_INTEGRATION.md) for details.
+
 ## Resolution Order
 
 1. Explicit `--output` or alias flag
 2. `TOOLI_OUTPUT` environment variable
-3. TTY detection: TTY → `AUTO` (Rich), non-TTY → `JSON`
+3. `TOOLI_CALLER` detection (agents default to JSON)
+4. TTY detection: TTY → `AUTO` (Rich), non-TTY → `JSON`
 
 ## Return Value Routing
 

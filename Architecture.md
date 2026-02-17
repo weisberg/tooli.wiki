@@ -56,6 +56,8 @@ Type annotations drive both pipelines simultaneously. `Annotated[str, Argument(h
 | `OutputMode` | `tooli/output.py` | Enum for output format selection |
 | `Envelope` | `tooli/envelope.py` | Pydantic model for JSON output wrapper |
 | `ToolContext` | `tooli/command.py` | Dataclass carrying global flag values |
+| `ExecutionContext` | `tooli/detect.py` | Frozen dataclass with caller detection results |
+| `CallerCategory` | `tooli/detect.py` | Enum: human, ai_agent, ci_cd, container, unknown_automation |
 
 ## Output Flow
 

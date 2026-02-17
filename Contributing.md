@@ -59,6 +59,7 @@ tooli/
 ├── schema.py            # JSON Schema generation
 ├── config.py            # Configuration precedence
 ├── annotations.py       # Behavioral annotations
+├── detect.py            # Caller detection (TOOLI_CALLER convention + heuristics)
 ├── testing.py           # Test utilities (TooliTestClient)
 ├── docs/
 │   ├── skill.py         # SKILL.md generation
